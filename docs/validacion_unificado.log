@@ -1,0 +1,507 @@
+
+===== Instalación nueva =====
+Changed database context to 'electrotech_unificado_0fabda88'.
+01 completado: siete tablas disponibles en electrotech_unificado_0fabda88; las existentes se conservaron.
+Changed database context to 'electrotech_unificado_0fabda88'.
+OK: CHECK rechazó cantidad cero.
+OK: FK impidió borrar un cliente con pedidos.
+Categorias 10
+Clientes 10
+Sucursales 10
+Productos 12
+Pedidos 10
+DetallePedidos 20
+AuditoriaPrecios 12
+Changed database context to 'electrotech_unificado_0fabda88'.
+1 2026-03-02 10:00:00 Ana Pérez SUC-01 Laptop Dell Inspiron 1 45000.00 45000.00
+1 2026-03-02 10:00:00 Ana Pérez SUC-01 Mouse inalámbrico 2 650.00 1300.00
+2 2026-03-03 10:00:00 Luis Gómez SUC-02 Samsung Galaxy A55 1 24500.00 24500.00
+2 2026-03-03 10:00:00 Luis Gómez SUC-02 Audífonos Bluetooth 1 1800.00 1800.00
+3 2026-03-05 10:00:00 Ana Pérez SUC-03 Monitor de 24 pulgadas 2 9000.00 18000.00
+3 2026-03-05 10:00:00 Ana Pérez SUC-03 SSD de 1 TB 1 4200.00 4200.00
+4 2026-03-08 10:00:00 María Reyes SUC-04 Router inalámbrico 1 2900.00 2900.00
+4 2026-03-08 10:00:00 María Reyes SUC-04 Impresora multifunción 1 12500.00 12500.00
+5 2026-03-10 10:00:00 José Peña SUC-05 UPS de 1000 VA 1 6500.00 6500.00
+5 2026-03-10 10:00:00 José Peña SUC-05 Mochila para laptop 2 1200.00 2400.00
+6 2026-03-14 10:00:00 Carmen Taveras SUC-06 Laptop Dell Inspiron 1 45000.00 45000.00
+6 2026-03-14 10:00:00 Carmen Taveras SUC-06 Audífonos Bluetooth 2 1800.00 3600.00
+7 2026-03-18 10:00:00 Pedro Almonte SUC-07 Samsung Galaxy A55 2 24500.00 49000.00
+7 2026-03-18 10:00:00 Pedro Almonte SUC-07 Mouse inalámbrico 3 650.00 1950.00
+8 2026-03-22 10:00:00 Sofía Díaz SUC-08 Monitor de 24 pulgadas 1 9000.00 9000.00
+8 2026-03-22 10:00:00 Sofía Díaz SUC-08 SSD de 1 TB 2 4200.00 8400.00
+9 2026-03-27 10:00:00 Carlos Núñez SUC-09 Router inalámbrico 2 2900.00 5800.00
+9 2026-03-27 10:00:00 Carlos Núñez SUC-09 Impresora multifunción 1 12500.00 12500.00
+10 2026-03-30 10:00:00 Laura Martínez SUC-10 UPS de 1000 VA 1 6500.00 6500.00
+10 2026-03-30 10:00:00 Laura Martínez SUC-10 Mochila para laptop 1 1200.00 1200.00
+1 Ana Pérez 1 2026-03-02 10:00:00
+1 Ana Pérez 3 2026-03-05 10:00:00
+2 Luis Gómez 2 2026-03-03 10:00:00
+3 María Reyes 4 2026-03-08 10:00:00
+4 José Peña 5 2026-03-10 10:00:00
+5 Carmen Taveras 6 2026-03-14 10:00:00
+6 Pedro Almonte 7 2026-03-18 10:00:00
+7 Sofía Díaz 8 2026-03-22 10:00:00
+8 Carlos Núñez 9 2026-03-27 10:00:00
+9 Laura Martínez 10 2026-03-30 10:00:00
+10 Diego Santos NULL NULL
+ET-011 Teclado mecánico Periféricos
+ET-012 Bocina portátil Audio
+SUC-07 Higüey 1 50950.00
+SUC-06 San Cristóbal 1 48600.00
+SUC-01 Santo Domingo 1 46300.00
+SUC-02 Santiago 1 26300.00
+SUC-03 La Romana 1 22200.00
+SUC-09 Bonao 1 18300.00
+SUC-08 San Francisco de Macorís 1 17400.00
+SUC-04 Puerto Plata 1 15400.00
+SUC-05 San Pedro de Macorís 1 8900.00
+SUC-10 Baní 1 7700.00
+1 Ana Pérez 68500.00
+6 Pedro Almonte 50950.00
+5 Carmen Taveras 48600.00
+ET-001 Laptop Dell Inspiron 45000.00
+ET-002 Samsung Galaxy A55 24500.00
+ET-008 Impresora multifunción 12500.00
+Changed database context to 'electrotech_unificado_0fabda88'.
+1 2026-03-02 10:00:00 1 SUC-01 Santo Domingo Ana Pérez 1 Laptop Dell Inspiron 1 45000.00 45000.00
+1 2026-03-02 10:00:00 1 SUC-01 Santo Domingo Ana Pérez 3 Mouse inalámbrico 2 650.00 1300.00
+2 2026-03-03 10:00:00 2 SUC-02 Santiago Luis Gómez 2 Samsung Galaxy A55 1 24500.00 24500.00
+2 2026-03-03 10:00:00 2 SUC-02 Santiago Luis Gómez 4 Audífonos Bluetooth 1 1800.00 1800.00
+3 2026-03-05 10:00:00 3 SUC-03 La Romana Ana Pérez 5 Monitor de 24 pulgadas 2 9000.00 18000.00
+3 2026-03-05 10:00:00 3 SUC-03 La Romana Ana Pérez 6 SSD de 1 TB 1 4200.00 4200.00
+4 2026-03-08 10:00:00 4 SUC-04 Puerto Plata María Reyes 7 Router inalámbrico 1 2900.00 2900.00
+4 2026-03-08 10:00:00 4 SUC-04 Puerto Plata María Reyes 8 Impresora multifunción 1 12500.00 12500.00
+5 2026-03-10 10:00:00 5 SUC-05 San Pedro de Macorís José Peña 9 UPS de 1000 VA 1 6500.00 6500.00
+5 2026-03-10 10:00:00 5 SUC-05 San Pedro de Macorís José Peña 10 Mochila para laptop 2 1200.00 2400.00
+6 2026-03-14 10:00:00 6 SUC-06 San Cristóbal Carmen Taveras 1 Laptop Dell Inspiron 1 45000.00 45000.00
+6 2026-03-14 10:00:00 6 SUC-06 San Cristóbal Carmen Taveras 4 Audífonos Bluetooth 2 1800.00 3600.00
+7 2026-03-18 10:00:00 7 SUC-07 Higüey Pedro Almonte 2 Samsung Galaxy A55 2 24500.00 49000.00
+7 2026-03-18 10:00:00 7 SUC-07 Higüey Pedro Almonte 3 Mouse inalámbrico 3 650.00 1950.00
+8 2026-03-22 10:00:00 8 SUC-08 San Francisco de Macorís Sofía Díaz 5 Monitor de 24 pulgadas 1 9000.00 9000.00
+8 2026-03-22 10:00:00 8 SUC-08 San Francisco de Macorís Sofía Díaz 6 SSD de 1 TB 2 4200.00 8400.00
+9 2026-03-27 10:00:00 9 SUC-09 Bonao Carlos Núñez 7 Router inalámbrico 2 2900.00 5800.00
+9 2026-03-27 10:00:00 9 SUC-09 Bonao Carlos Núñez 8 Impresora multifunción 1 12500.00 12500.00
+10 2026-03-30 10:00:00 10 SUC-10 Baní Laura Martínez 9 UPS de 1000 VA 1 6500.00 6500.00
+10 2026-03-30 10:00:00 10 SUC-10 Baní Laura Martínez 10 Mochila para laptop 1 1200.00 1200.00
+1 2026-03-02 10:00:00 Ana Pérez Laptop Dell Inspiron 1 45000.00 45000.00
+1 2026-03-02 10:00:00 Ana Pérez Mouse inalámbrico 2 650.00 1300.00
+OK: procedimiento rechazó sucursal inexistente.
+Después de INSERT: -5 y -4 11 95
+Después de INSERT: -5 y -4 12 96
+OK: INSERT, UPDATE y DELETE de varias filas mantuvieron el stock.
+OK: stock insuficiente rechazó la venta completa.
+OK: auditoría multifila; no registra actualizaciones sin cambio.
+3 650.00 660.00 sa
+2 24500.00 24510.00 sa
+1 45000.00 45010.00 sa
+Changed database context to 'electrotech_unificado_0fabda88'.
+OK: el analista no puede leer directamente Clientes.
+OK: el analista no puede modificar Productos.
+OK: usuario de mínimo privilegio verificado y contexto restaurado.
+AnalistaVentas 20
+dbo
+Changed database context to 'electrotech_unificado_0fabda88'.
+dbo AuditoriaPrecios IX_Auditoria_Producto_Fecha NONCLUSTERED
+dbo DetallePedidos IX_Detalle_Producto NONCLUSTERED
+dbo Pedidos IX_Pedidos_Cliente NONCLUSTERED
+dbo Pedidos IX_Pedidos_Fecha NONCLUSTERED
+dbo Pedidos IX_Pedidos_Sucursal_Fecha NONCLUSTERED
+dbo Productos IX_Productos_Categoria NONCLUSTERED
+1 2026-03-02 10:00:00
+2 2026-03-03 10:00:00
+3 2026-03-05 10:00:00
+4 2026-03-08 10:00:00
+5 2026-03-10 10:00:00
+6 2026-03-14 10:00:00
+7 2026-03-18 10:00:00
+8 2026-03-22 10:00:00
+9 2026-03-27 10:00:00
+10 2026-03-30 10:00:00
+Table 'Pedidos'. Scan count 1, logical reads 2, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.
+OK: índices disponibles; los existentes se conservaron. Consulta ejecutada con plan real y lecturas lógicas.
+<ShowPlanXML xmlns="http://schemas.microsoft.com/sqlserver/2004/07/showplan" Version="1.564" Build="16.0.4325.4"><BatchSequence><Batch><Statements><StmtSimple StatementText="SELECT [ID_Pedido],[Fecha] FROM [dbo].[Pedidos] WHERE [Fecha]&gt;=@1 AND [Fecha]&lt;@2 ORDER BY [Fecha] ASC" StatementId="1" StatementCompId="7" StatementType="SELECT" StatementSqlHandle="0x090034BB688D23A1D50FBB21CCB2C26C041F0000000000000000000000000000000000000000000000000000" DatabaseContextSettingsId="1" ParentObjectId="0" StatementParameterizationType="2" RetrievedFromCache="true" StatementSubTreeCost="0.003293" StatementEstRows="10" SecurityPolicyApplied="false" StatementOptmLevel="TRIVIAL" QueryHash="0x99FD1277DDADCFFA" QueryPlanHash="0x8E6907E4935E7AE7" CardinalityEstimationModelVersion="160"><StatementSetOptions QUOTED_IDENTIFIER="false" ARITHABORT="false" CONCAT_NULL_YIELDS_NULL="true" ANSI_NULLS="true" ANSI_PADDING="true" ANSI_WARNINGS="true" NUMERIC_ROUNDABORT="false"></StatementSetOptions><QueryPlan DegreeOfParallelism="1" CachedPlanSize="40" CompileTime="0" CompileCPU="0" CompileMemory="152"><MemoryGrantInfo SerialRequiredMemory="0" SerialDesiredMemory="0" GrantedMemory="0" MaxUsedMemory="0"></MemoryGrantInfo><OptimizerHardwareDependentProperties EstimatedAvailableMemoryGrant="65013" EstimatedPagesCached="40633" EstimatedAvailableDegreeOfParallelism="5" MaxCompileMemory="3442728"></OptimizerHardwareDependentProperties><OptimizerStatsUsage><StatisticsInfo LastUpdate="2026-12-05T03:55:49.70" ModificationCount="0" SamplingPercent="100" Statistics="[IX_Pedidos_Fecha]" Table="[Pedidos]" Schema="[dbo]" Database="[electrotech_unificado_0fabda88]"></StatisticsInfo></OptimizerStatsUsage><QueryTimeStats ElapsedTime="0" CpuTime="0"></QueryTimeStats><RelOp NodeId="0" PhysicalOp="Nested Loops" LogicalOp="Inner Join" EstimateRows="10" EstimatedRowsRead="10" EstimateIO="0.003125" EstimateCPU="0.000168" AvgRowSize="17" EstimatedTotalSubtreeCost="0.003293" TableCardinality="10" Parallel="0" EstimateRebinds="0" EstimateRewinds="0" EstimatedExecutionMode="Row"><OutputList><ColumnReference Database="[electrotech_unificado_0fabda88]" Schema="[dbo]" Table="[Pedidos]" Column="ID_Pedido"></ColumnReference><ColumnReference Database="[electrotech_unificado_0fabda88]" Schema="[dbo]" Table="[Pedidos]" Column="Fecha"></ColumnReference></OutputList><RunTimeInformation><RunTimeCountersPerThread Thread="0" ActualRows="10" Batches="0" ActualElapsedms="0" ActualCPUms="0" ActualEndOfScans="1" ActualExecutions="1" ActualExecutionMode="Row"></RunTimeCountersPerThread></RunTimeInformation><NestedLoops Optimized="0"><OuterReferences><ColumnReference Column="Expr1010"></ColumnReference><ColumnReference Column="Expr1011"></ColumnReference><ColumnReference Column="Expr1012"></ColumnReference></OuterReferences><RelOp NodeId="1" PhysicalOp="Merge Interval" LogicalOp="Merge Interval" EstimateRows="2" EstimateIO="0" EstimateCPU="0" AvgRowSize="23" EstimatedTotalSubtreeCost="0" Parallel="0" EstimateRebinds="0" EstimateRewinds="0" EstimatedExecutionMode="Row"><OutputList><ColumnReference Column="Expr1010"></ColumnReference><ColumnReference Column="Expr1011"></ColumnReference><ColumnReference Column="Expr1012"></ColumnReference></OutputList><RunTimeInformation><RunTimeCountersPerThread Thread="0" ActualRows="1" Batches="0" ActualElapsedms="0" ActualCPUms="0" ActualEndOfScans="1" ActualExecutions="1" ActualExecutionMode="Row"></RunTimeCountersPerThread></RunTimeInformation><MergeInterval><RelOp NodeId="2" PhysicalOp="Concatenation" LogicalOp="Concatenation" EstimateRows="2" EstimateIO="0" EstimateCPU="0" AvgRowSize="23" EstimatedTotalSubtreeCost="0" Parallel="0" EstimateRebinds="0" EstimateRewinds="0" EstimatedExecutionMode="Row"><OutputList><ColumnReference Column="Expr1010"></ColumnReference><ColumnReference Column="Expr1011"></ColumnReference><ColumnReference Column="Expr1012"></ColumnReference></OutputList><RunTimeInformation><RunTimeCountersPerThread Thread="0" ActualRows="2" Batches="0" ActualElapsedms="0" ActualCPUms="0" ActualEndOfScans="1" ActualExecutions="1" ActualExecutionMode="Row"></RunTimeCountersPerThread></RunTimeInformation><Concat><DefinedValues><DefinedValue><ColumnReference Column="Expr1010"></ColumnReference><ColumnReference Column="Expr1005"></ColumnReference><ColumnReference Column="Expr1008"></ColumnReference></DefinedValue><DefinedValue><ColumnReference Column="Expr1011"></ColumnReference><ColumnReference Column="Expr1006"></ColumnReference><ColumnReference Column="Expr1009"></ColumnReference></DefinedValue><DefinedValue><ColumnReference Column="Expr1012"></ColumnReference><ColumnReference Column="Expr1004"></ColumnReference><ColumnReference Column="Expr1007"></ColumnReference></DefinedValue></DefinedValues><RelOp NodeId="3" PhysicalOp="Compute Scalar" LogicalOp="Compute Scalar" EstimateRows="1" EstimateIO="0" EstimateCPU="0" AvgRowSize="23" EstimatedTotalSubtreeCost="0" Parallel="0" EstimateRebinds="0" EstimateRewinds="0" EstimatedExecutionMode="Row"><OutputList><ColumnReference Column="Expr1005"></ColumnReference><ColumnReference Column="Expr1006"></ColumnReference><ColumnReference Column="Expr1004"></ColumnReference></OutputList><RunTimeInformation><RunTimeCountersPerThread Thread="0" ActualRows="1" Batches="0" ActualElapsedms="0" ActualCPUms="0" ActualEndOfScans="1" ActualExecutions="1" ActualExecutionMode="Row"></RunTimeCountersPerThread></RunTimeInformation><ComputeScalar><DefinedValues><DefinedValue><ValueVector><ColumnReference Column="Expr1005"></ColumnReference><ColumnReference Column="Expr1006"></ColumnReference><ColumnReference Column="Expr1004"></ColumnReference></ValueVector><ScalarOperator ScalarString="GetRangeWithMismatchedTypes(CONVERT_IMPLICIT(datetime2(7),[@1],0),NULL,(22))"><Intrinsic FunctionName="GetRangeWithMismatchedTypes"><ScalarOperator><Identifier><ColumnReference Column="ConstExpr1002"><ScalarOperator><Convert DataType="datetime2" Scale="7" Style="0" Implicit="1"><ScalarOperator><Identifier><ColumnReference Column="@1"></ColumnReference></Identifier></ScalarOperator></Convert></ScalarOperator></ColumnReference></Identifier></ScalarOperator><ScalarOperator><Const ConstValue="NULL"></Const></ScalarOperator><ScalarOperator><Const ConstValue="(22)"></Const></ScalarOperator></Intrinsic></ScalarOperator></DefinedValue></DefinedValues><RelOp NodeId="4" PhysicalOp="Constant Scan" LogicalOp="Constant Scan" EstimateRows="1" EstimateIO="0" EstimateCPU="0" AvgRowSize="0" EstimatedTotalSubtreeCost="0" Parallel="0" EstimateRebinds="0" EstimateRewinds="0" EstimatedExecutionMode="Row"><OutputList></OutputList><RunTimeInformation><RunTimeCountersPerThread Thread="0" ActualRows="1" Batches="0" ActualElapsedms="0" ActualCPUms="0" ActualEndOfScans="1" ActualExecutions="1" ActualExecutionMode="Row"></RunTimeCountersPerThread></RunTimeInformation><ConstantScan></ConstantScan></RelOp></ComputeScalar></RelOp><RelOp NodeId="5" PhysicalOp="Compute Scalar" LogicalOp="Compute Scalar" EstimateRows="1" EstimateIO="0" EstimateCPU="0" AvgRowSize="23" EstimatedTotalSubtreeCost="0" Parallel="0" EstimateRebinds="0" EstimateRewinds="0" EstimatedExecutionMode="Row"><OutputList><ColumnReference Column="Expr1008"></ColumnReference><ColumnReference Column="Expr1009"></ColumnReference><ColumnReference Column="Expr1007"></ColumnReference></OutputList><RunTimeInformation><RunTimeCountersPerThread Thread="0" ActualRows="1" Batches="0" ActualElapsedms="0" ActualCPUms="0" ActualEndOfScans="1" ActualExecutions="1" ActualExecutionMode="Row"></RunTimeCountersPerThread></RunTimeInformation><ComputeScalar><DefinedValues><DefinedValue><ValueVector><ColumnReference Column="Expr1008"></ColumnReference><ColumnReference Column="Expr1009"></ColumnReference><ColumnReference Column="Expr1007"></ColumnReference></ValueVector><ScalarOperator ScalarString="GetRangeWithMismatchedTypes(NULL,CONVERT_IMPLICIT(datetime2(7),[@2],0),(10))"><Intrinsic FunctionName="GetRangeWithMismatchedTypes"><ScalarOperator><Const ConstValue="NULL"></Const></ScalarOperator><ScalarOperator><Identifier><ColumnReference Column="ConstExpr1003"><ScalarOperator><Convert DataType="datetime2" Scale="7" Style="0" Implicit="1"><ScalarOperator><Identifier><ColumnReference Column="@2"></ColumnReference></Identifier></ScalarOperator></Convert></ScalarOperator></ColumnReference></Identifier></ScalarOperator><ScalarOperator><Const ConstValue="(10)"></Const></ScalarOperator></Intrinsic></ScalarOperator></DefinedValue></DefinedValues><RelOp NodeId="6" PhysicalOp="Constant Scan" LogicalOp="Constant Scan" EstimateRows="1" EstimateIO="0" EstimateCPU="0" AvgRowSize="0" EstimatedTotalSubtreeCost="0" Parallel="0" EstimateRebinds="0" EstimateRewinds="0" EstimatedExecutionMode="Row"><OutputList></OutputList><RunTimeInformation><RunTimeCountersPerThread Thread="0" ActualRows="1" Batches="0" ActualElapsedms="0" ActualCPUms="0" ActualEndOfScans="1" ActualExecutions="1" ActualExecutionMode="Row"></RunTimeCountersPerThread></RunTimeInformation><ConstantScan></ConstantScan></RelOp></ComputeScalar></RelOp></Concat></RelOp></MergeInterval></RelOp><RelOp NodeId="7" PhysicalOp="Index Seek" LogicalOp="Index Seek" EstimateRows="10" EstimatedRowsRead="10" EstimateIO="0.003125" EstimateCPU="0.000168" AvgRowSize="17" EstimatedTotalSubtreeCost="0.003293" TableCardinality="10" Parallel="0" EstimateRebinds="0" EstimateRewinds="0" EstimatedExecutionMode="Row"><OutputList><ColumnReference Database="[electrotech_unificado_0fabda88]" Schema="[dbo]" Table="[Pedidos]" Column="ID_Pedido"></ColumnReference><ColumnReference Database="[electrotech_unificado_0fabda88]" Schema="[dbo]" Table="[Pedidos]" Column="Fecha"></ColumnReference></OutputList><RunTimeInformation><RunTimeCountersPerThread Thread="0" ActualRows="10" Batches="0" ActualElapsedms="0" ActualCPUms="0" ActualScans="1" ActualLogicalReads="2" ActualPhysicalReads="0" ActualReadAheads="0" ActualLobLogicalReads="0" ActualLobPhysicalReads="0" ActualLobReadAheads="0" ActualRowsRead="10" ActualEndOfScans="1" ActualExecutions="1" ActualExecutionMode="Row"></RunTimeCountersPerThread></RunTimeInformation><IndexScan Ordered="1" ScanDirection="FORWARD" ForcedIndex="0" ForceSeek="0" ForceScan="0" NoExpandHint="0" Storage="RowStore"><DefinedValues><DefinedValue><ColumnReference Database="[electrotech_unificado_0fabda88]" Schema="[dbo]" Table="[Pedidos]" Column="ID_Pedido"></ColumnReference></DefinedValue><DefinedValue><ColumnReference Database="[electrotech_unificado_0fabda88]" Schema="[dbo]" Table="[Pedidos]" Column="Fecha"></ColumnReference></DefinedValue></DefinedValues><Object Database="[electrotech_unificado_0fabda88]" Schema="[dbo]" Table="[Pedidos]" Index="[IX_Pedidos_Fecha]" IndexKind="NonClustered" Storage="RowStore"></Object><SeekPredicates><SeekPredicateNew><SeekKeys><StartRange ScanType="GT"><RangeColumns><ColumnReference Database="[electrotech_unificado_0fabda88]" Schema="[dbo]" Table="[Pedidos]" Column="Fecha"></ColumnReference></RangeColumns><RangeExpressions><ScalarOperator ScalarString="[Expr1010]"><Identifier><ColumnReference Column="Expr1010"></ColumnReference></Identifier></ScalarOperator></RangeExpressions></StartRange><EndRange ScanType="LT"><RangeColumns><ColumnReference Database="[electrotech_unificado_0fabda88]" Schema="[dbo]" Table="[Pedidos]" Column="Fecha"></ColumnReference></RangeColumns><RangeExpressions><ScalarOperator ScalarString="[Expr1011]"><Identifier><ColumnReference Column="Expr1011"></ColumnReference></Identifier></ScalarOperator></RangeExpressions></EndRange></SeekKeys></SeekPredicateNew></SeekPredicates></IndexScan></RelOp></NestedLoops></RelOp><ParameterList><ColumnReference Column="@2" ParameterDataType="varchar(8000)" ParameterCompiledValue="&apos;20260401&apos;" ParameterRuntimeValue="&apos;20260401&apos;"></ColumnReference><ColumnReference Column="@1" ParameterDataType="varchar(8000)" ParameterCompiledValue="&apos;20260301&apos;" ParameterRuntimeValue="&apos;20260301&apos;"></ColumnReference></ParameterList></QueryPlan></StmtSimple></Statements></Batch></BatchSequence></ShowPlanXML>
+Changed database context to 'electrotech_unificado_0fabda88'.
+OK: conteos, 29 unidades, 262050.00 DOP e inventario inicial.
+OK: correo duplicado rechazado.
+OK: cliente inexistente rechazado.
+OK: fallo de detalle revirtió cabecera, detalle y stock.
+OK: cambiar el producto de una línea ajusta ambos stocks.
+VALIDACIÓN COMPLETA: todas las comprobaciones pasaron.
+Changed database context to 'electrotech_unificado_0fabda88'.
+dbo AuditoriaPrecios 12
+dbo Categorias 10
+dbo Clientes 10
+dbo DetallePedidos 20
+dbo Pedidos 10
+dbo Productos 12
+dbo Sucursales 10
+dbo AuditoriaPrecios 1 ID_Auditoria int No
+dbo AuditoriaPrecios 2 ID_Producto int No
+dbo AuditoriaPrecios 3 PrecioAnterior decimal No
+dbo AuditoriaPrecios 4 PrecioNuevo decimal No
+dbo AuditoriaPrecios 5 FechaCambio datetime2 No
+dbo AuditoriaPrecios 6 Usuario nvarchar No
+dbo Categorias 1 ID_Categoria int No
+dbo Categorias 2 Nombre nvarchar No
+dbo Clientes 1 ID_Cliente int No
+dbo Clientes 2 Nombre nvarchar No
+dbo Clientes 3 Email nvarchar No
+dbo Clientes 4 Telefono nvarchar Sí
+dbo Clientes 5 FechaRegistro date No
+dbo DetallePedidos 1 ID_Pedido int No
+dbo DetallePedidos 2 ID_Producto int No
+dbo DetallePedidos 3 Cantidad int No
+dbo DetallePedidos 4 PrecioUnitario decimal No
+dbo Pedidos 1 ID_Pedido int No
+dbo Pedidos 2 Fecha datetime2 No
+dbo Pedidos 3 ID_Cliente int No
+dbo Pedidos 4 ID_Sucursal int No
+dbo Productos 1 ID_Producto int No
+dbo Productos 2 SKU varchar No
+dbo Productos 3 Nombre nvarchar No
+dbo Productos 4 Precio decimal No
+dbo Productos 5 Stock int No
+dbo Productos 6 ID_Categoria int No
+dbo Sucursales 1 ID_Sucursal int No
+dbo Sucursales 2 Codigo varchar No
+dbo Sucursales 3 Ciudad nvarchar No
+dbo Sucursales 4 Direccion nvarchar No
+1 Computadoras
+2 Celulares
+3 Periféricos
+4 Audio
+5 Monitores
+6 Almacenamiento
+7 Redes
+8 Impresión
+9 Energía
+10 Accesorios
+1 Ana Pérez ana@example.com 809-555-0101 2026-01-10
+2 Luis Gómez luis@example.com 809-555-0102 2026-01-11
+3 María Reyes maria@example.com NULL 2026-01-12
+4 José Peña jose@example.com 809-555-0104 2026-01-13
+5 Carmen Taveras carmen@example.com 809-555-0105 2026-01-14
+6 Pedro Almonte pedro@example.com 809-555-0106 2026-01-15
+7 Sofía Díaz sofia@example.com 809-555-0107 2026-01-16
+8 Carlos Núñez carlos@example.com 809-555-0108 2026-01-17
+9 Laura Martínez laura@example.com 809-555-0109 2026-01-18
+10 Diego Santos diego@example.com NULL 2026-01-19
+1 SUC-01 Santo Domingo Local ficticio 01, avenida Central
+2 SUC-02 Santiago Local ficticio 02, avenida Central
+3 SUC-03 La Romana Local ficticio 03, avenida Central
+4 SUC-04 Puerto Plata Local ficticio 04, avenida Central
+5 SUC-05 San Pedro de Macorís Local ficticio 05, avenida Central
+6 SUC-06 San Cristóbal Local ficticio 06, avenida Central
+7 SUC-07 Higüey Local ficticio 07, avenida Central
+8 SUC-08 San Francisco de Macorís Local ficticio 08, avenida Central
+9 SUC-09 Bonao Local ficticio 09, avenida Central
+10 SUC-10 Baní Local ficticio 10, avenida Central
+1 ET-001 Laptop Dell Inspiron 45000.00 98 1
+2 ET-002 Samsung Galaxy A55 24500.00 97 2
+3 ET-003 Mouse inalámbrico 650.00 95 3
+4 ET-004 Audífonos Bluetooth 1800.00 97 4
+5 ET-005 Monitor de 24 pulgadas 9000.00 97 5
+6 ET-006 SSD de 1 TB 4200.00 97 6
+7 ET-007 Router inalámbrico 2900.00 97 7
+8 ET-008 Impresora multifunción 12500.00 98 8
+9 ET-009 UPS de 1000 VA 6500.00 98 9
+10 ET-010 Mochila para laptop 1200.00 97 10
+11 ET-011 Teclado mecánico 3200.00 100 3
+12 ET-012 Bocina portátil 2900.00 100 4
+1 2026-03-02 10:00:00 1 1
+2 2026-03-03 10:00:00 2 2
+3 2026-03-05 10:00:00 1 3
+4 2026-03-08 10:00:00 3 4
+5 2026-03-10 10:00:00 4 5
+6 2026-03-14 10:00:00 5 6
+7 2026-03-18 10:00:00 6 7
+8 2026-03-22 10:00:00 7 8
+9 2026-03-27 10:00:00 8 9
+10 2026-03-30 10:00:00 9 10
+1 1 1 45000.00
+1 3 2 650.00
+2 2 1 24500.00
+2 4 1 1800.00
+3 5 2 9000.00
+3 6 1 4200.00
+4 7 1 2900.00
+4 8 1 12500.00
+5 9 1 6500.00
+5 10 2 1200.00
+6 1 1 45000.00
+6 4 2 1800.00
+7 2 2 24500.00
+7 3 3 650.00
+8 5 1 9000.00
+8 6 2 4200.00
+9 7 2 2900.00
+9 8 1 12500.00
+10 9 1 6500.00
+10 10 1 1200.00
+1 1 44900.00 45000.00 2026-02-01 00:00:00 Carga inicial simulada
+2 2 24400.00 24500.00 2026-02-01 00:00:00 Carga inicial simulada
+3 3 550.00 650.00 2026-02-01 00:00:00 Carga inicial simulada
+4 4 1700.00 1800.00 2026-02-01 00:00:00 Carga inicial simulada
+5 5 8900.00 9000.00 2026-02-01 00:00:00 Carga inicial simulada
+6 6 4100.00 4200.00 2026-02-01 00:00:00 Carga inicial simulada
+7 7 2800.00 2900.00 2026-02-01 00:00:00 Carga inicial simulada
+8 8 12400.00 12500.00 2026-02-01 00:00:00 Carga inicial simulada
+9 9 6400.00 6500.00 2026-02-01 00:00:00 Carga inicial simulada
+10 10 1100.00 1200.00 2026-02-01 00:00:00 Carga inicial simulada
+11 11 3100.00 3200.00 2026-02-01 00:00:00 Carga inicial simulada
+12 12 2800.00 2900.00 2026-02-01 00:00:00 Carga inicial simulada
+
+===== Segunda ejecución =====
+La base electrotech_unificado_0fabda88 ya existe; se conserva.
+Changed database context to 'electrotech_unificado_0fabda88'.
+01 completado: siete tablas disponibles en electrotech_unificado_0fabda88; las existentes se conservaron.
+Changed database context to 'electrotech_unificado_0fabda88'.
+02: ya hay datos; se conservan sin duplicar registros ni descontar stock nuevamente.
+OK: CHECK rechazó cantidad cero.
+OK: FK impidió borrar un cliente con pedidos.
+Categorias 10
+Clientes 10
+Sucursales 10
+Productos 12
+Pedidos 10
+DetallePedidos 20
+AuditoriaPrecios 12
+Changed database context to 'electrotech_unificado_0fabda88'.
+1 2026-03-02 10:00:00 Ana Pérez SUC-01 Laptop Dell Inspiron 1 45000.00 45000.00
+1 2026-03-02 10:00:00 Ana Pérez SUC-01 Mouse inalámbrico 2 650.00 1300.00
+2 2026-03-03 10:00:00 Luis Gómez SUC-02 Samsung Galaxy A55 1 24500.00 24500.00
+2 2026-03-03 10:00:00 Luis Gómez SUC-02 Audífonos Bluetooth 1 1800.00 1800.00
+3 2026-03-05 10:00:00 Ana Pérez SUC-03 Monitor de 24 pulgadas 2 9000.00 18000.00
+3 2026-03-05 10:00:00 Ana Pérez SUC-03 SSD de 1 TB 1 4200.00 4200.00
+4 2026-03-08 10:00:00 María Reyes SUC-04 Router inalámbrico 1 2900.00 2900.00
+4 2026-03-08 10:00:00 María Reyes SUC-04 Impresora multifunción 1 12500.00 12500.00
+5 2026-03-10 10:00:00 José Peña SUC-05 UPS de 1000 VA 1 6500.00 6500.00
+5 2026-03-10 10:00:00 José Peña SUC-05 Mochila para laptop 2 1200.00 2400.00
+6 2026-03-14 10:00:00 Carmen Taveras SUC-06 Laptop Dell Inspiron 1 45000.00 45000.00
+6 2026-03-14 10:00:00 Carmen Taveras SUC-06 Audífonos Bluetooth 2 1800.00 3600.00
+7 2026-03-18 10:00:00 Pedro Almonte SUC-07 Samsung Galaxy A55 2 24500.00 49000.00
+7 2026-03-18 10:00:00 Pedro Almonte SUC-07 Mouse inalámbrico 3 650.00 1950.00
+8 2026-03-22 10:00:00 Sofía Díaz SUC-08 Monitor de 24 pulgadas 1 9000.00 9000.00
+8 2026-03-22 10:00:00 Sofía Díaz SUC-08 SSD de 1 TB 2 4200.00 8400.00
+9 2026-03-27 10:00:00 Carlos Núñez SUC-09 Router inalámbrico 2 2900.00 5800.00
+9 2026-03-27 10:00:00 Carlos Núñez SUC-09 Impresora multifunción 1 12500.00 12500.00
+10 2026-03-30 10:00:00 Laura Martínez SUC-10 UPS de 1000 VA 1 6500.00 6500.00
+10 2026-03-30 10:00:00 Laura Martínez SUC-10 Mochila para laptop 1 1200.00 1200.00
+1 Ana Pérez 1 2026-03-02 10:00:00
+1 Ana Pérez 3 2026-03-05 10:00:00
+2 Luis Gómez 2 2026-03-03 10:00:00
+3 María Reyes 4 2026-03-08 10:00:00
+4 José Peña 5 2026-03-10 10:00:00
+5 Carmen Taveras 6 2026-03-14 10:00:00
+6 Pedro Almonte 7 2026-03-18 10:00:00
+7 Sofía Díaz 8 2026-03-22 10:00:00
+8 Carlos Núñez 9 2026-03-27 10:00:00
+9 Laura Martínez 10 2026-03-30 10:00:00
+10 Diego Santos NULL NULL
+ET-011 Teclado mecánico Periféricos
+ET-012 Bocina portátil Audio
+SUC-07 Higüey 1 50950.00
+SUC-06 San Cristóbal 1 48600.00
+SUC-01 Santo Domingo 1 46300.00
+SUC-02 Santiago 1 26300.00
+SUC-03 La Romana 1 22200.00
+SUC-09 Bonao 1 18300.00
+SUC-08 San Francisco de Macorís 1 17400.00
+SUC-04 Puerto Plata 1 15400.00
+SUC-05 San Pedro de Macorís 1 8900.00
+SUC-10 Baní 1 7700.00
+1 Ana Pérez 68500.00
+6 Pedro Almonte 50950.00
+5 Carmen Taveras 48600.00
+ET-001 Laptop Dell Inspiron 45000.00
+ET-002 Samsung Galaxy A55 24500.00
+ET-008 Impresora multifunción 12500.00
+Changed database context to 'electrotech_unificado_0fabda88'.
+OK: procedimiento rechazó sucursal inexistente.
+1 2026-03-02 10:00:00 1 SUC-01 Santo Domingo Ana Pérez 1 Laptop Dell Inspiron 1 45000.00 45000.00
+1 2026-03-02 10:00:00 1 SUC-01 Santo Domingo Ana Pérez 3 Mouse inalámbrico 2 650.00 1300.00
+2 2026-03-03 10:00:00 2 SUC-02 Santiago Luis Gómez 2 Samsung Galaxy A55 1 24500.00 24500.00
+2 2026-03-03 10:00:00 2 SUC-02 Santiago Luis Gómez 4 Audífonos Bluetooth 1 1800.00 1800.00
+3 2026-03-05 10:00:00 3 SUC-03 La Romana Ana Pérez 5 Monitor de 24 pulgadas 2 9000.00 18000.00
+3 2026-03-05 10:00:00 3 SUC-03 La Romana Ana Pérez 6 SSD de 1 TB 1 4200.00 4200.00
+4 2026-03-08 10:00:00 4 SUC-04 Puerto Plata María Reyes 7 Router inalámbrico 1 2900.00 2900.00
+4 2026-03-08 10:00:00 4 SUC-04 Puerto Plata María Reyes 8 Impresora multifunción 1 12500.00 12500.00
+5 2026-03-10 10:00:00 5 SUC-05 San Pedro de Macorís José Peña 9 UPS de 1000 VA 1 6500.00 6500.00
+5 2026-03-10 10:00:00 5 SUC-05 San Pedro de Macorís José Peña 10 Mochila para laptop 2 1200.00 2400.00
+6 2026-03-14 10:00:00 6 SUC-06 San Cristóbal Carmen Taveras 1 Laptop Dell Inspiron 1 45000.00 45000.00
+6 2026-03-14 10:00:00 6 SUC-06 San Cristóbal Carmen Taveras 4 Audífonos Bluetooth 2 1800.00 3600.00
+7 2026-03-18 10:00:00 7 SUC-07 Higüey Pedro Almonte 2 Samsung Galaxy A55 2 24500.00 49000.00
+7 2026-03-18 10:00:00 7 SUC-07 Higüey Pedro Almonte 3 Mouse inalámbrico 3 650.00 1950.00
+8 2026-03-22 10:00:00 8 SUC-08 San Francisco de Macorís Sofía Díaz 5 Monitor de 24 pulgadas 1 9000.00 9000.00
+8 2026-03-22 10:00:00 8 SUC-08 San Francisco de Macorís Sofía Díaz 6 SSD de 1 TB 2 4200.00 8400.00
+9 2026-03-27 10:00:00 9 SUC-09 Bonao Carlos Núñez 7 Router inalámbrico 2 2900.00 5800.00
+9 2026-03-27 10:00:00 9 SUC-09 Bonao Carlos Núñez 8 Impresora multifunción 1 12500.00 12500.00
+10 2026-03-30 10:00:00 10 SUC-10 Baní Laura Martínez 9 UPS de 1000 VA 1 6500.00 6500.00
+10 2026-03-30 10:00:00 10 SUC-10 Baní Laura Martínez 10 Mochila para laptop 1 1200.00 1200.00
+1 2026-03-02 10:00:00 Ana Pérez Laptop Dell Inspiron 1 45000.00 45000.00
+1 2026-03-02 10:00:00 Ana Pérez Mouse inalámbrico 2 650.00 1300.00
+Después de INSERT: -5 y -4 11 95
+Después de INSERT: -5 y -4 12 96
+OK: INSERT, UPDATE y DELETE de varias filas mantuvieron el stock.
+OK: stock insuficiente rechazó la venta completa.
+OK: auditoría multifila; no registra actualizaciones sin cambio.
+3 650.00 660.00 sa
+2 24500.00 24510.00 sa
+1 45000.00 45010.00 sa
+Changed database context to 'electrotech_unificado_0fabda88'.
+OK: el analista no puede leer directamente Clientes.
+OK: el analista no puede modificar Productos.
+OK: usuario de mínimo privilegio verificado y contexto restaurado.
+AnalistaVentas 20
+dbo
+Changed database context to 'electrotech_unificado_0fabda88'.
+dbo AuditoriaPrecios IX_Auditoria_Producto_Fecha NONCLUSTERED
+dbo DetallePedidos IX_Detalle_Producto NONCLUSTERED
+dbo Pedidos IX_Pedidos_Cliente NONCLUSTERED
+dbo Pedidos IX_Pedidos_Fecha NONCLUSTERED
+dbo Pedidos IX_Pedidos_Sucursal_Fecha NONCLUSTERED
+dbo Productos IX_Productos_Categoria NONCLUSTERED
+1 2026-03-02 10:00:00
+2 2026-03-03 10:00:00
+3 2026-03-05 10:00:00
+4 2026-03-08 10:00:00
+5 2026-03-10 10:00:00
+6 2026-03-14 10:00:00
+7 2026-03-18 10:00:00
+8 2026-03-22 10:00:00
+9 2026-03-27 10:00:00
+10 2026-03-30 10:00:00
+Table 'Pedidos'. Scan count 1, logical reads 2, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.
+OK: índices disponibles; los existentes se conservaron. Consulta ejecutada con plan real y lecturas lógicas.
+<ShowPlanXML xmlns="http://schemas.microsoft.com/sqlserver/2004/07/showplan" Version="1.564" Build="16.0.4325.4"><BatchSequence><Batch><Statements><StmtSimple StatementText="SELECT [ID_Pedido],[Fecha] FROM [dbo].[Pedidos] WHERE [Fecha]&gt;=@1 AND [Fecha]&lt;@2 ORDER BY [Fecha] ASC" StatementId="1" StatementCompId="7" StatementType="SELECT" StatementSqlHandle="0x090034BB688D23A1D50FBB21CCB2C26C041F0000000000000000000000000000000000000000000000000000" DatabaseContextSettingsId="1" ParentObjectId="0" StatementParameterizationType="2" RetrievedFromCache="true" StatementSubTreeCost="0.003293" StatementEstRows="10" SecurityPolicyApplied="false" StatementOptmLevel="TRIVIAL" QueryHash="0x99FD1277DDADCFFA" QueryPlanHash="0x8E6907E4935E7AE7" CardinalityEstimationModelVersion="160"><StatementSetOptions QUOTED_IDENTIFIER="false" ARITHABORT="false" CONCAT_NULL_YIELDS_NULL="true" ANSI_NULLS="true" ANSI_PADDING="true" ANSI_WARNINGS="true" NUMERIC_ROUNDABORT="false"></StatementSetOptions><QueryPlan DegreeOfParallelism="1" CachedPlanSize="40" CompileTime="0" CompileCPU="0" CompileMemory="152"><MemoryGrantInfo SerialRequiredMemory="0" SerialDesiredMemory="0" GrantedMemory="0" MaxUsedMemory="0"></MemoryGrantInfo><OptimizerHardwareDependentProperties EstimatedAvailableMemoryGrant="65013" EstimatedPagesCached="40633" EstimatedAvailableDegreeOfParallelism="5" MaxCompileMemory="3442728"></OptimizerHardwareDependentProperties><OptimizerStatsUsage><StatisticsInfo LastUpdate="2026-12-05T03:55:49.70" ModificationCount="0" SamplingPercent="100" Statistics="[IX_Pedidos_Fecha]" Table="[Pedidos]" Schema="[dbo]" Database="[electrotech_unificado_0fabda88]"></StatisticsInfo></OptimizerStatsUsage><QueryTimeStats ElapsedTime="0" CpuTime="0"></QueryTimeStats><RelOp NodeId="0" PhysicalOp="Nested Loops" LogicalOp="Inner Join" EstimateRows="10" EstimatedRowsRead="10" EstimateIO="0.003125" EstimateCPU="0.000168" AvgRowSize="17" EstimatedTotalSubtreeCost="0.003293" TableCardinality="10" Parallel="0" EstimateRebinds="0" EstimateRewinds="0" EstimatedExecutionMode="Row"><OutputList><ColumnReference Database="[electrotech_unificado_0fabda88]" Schema="[dbo]" Table="[Pedidos]" Column="ID_Pedido"></ColumnReference><ColumnReference Database="[electrotech_unificado_0fabda88]" Schema="[dbo]" Table="[Pedidos]" Column="Fecha"></ColumnReference></OutputList><RunTimeInformation><RunTimeCountersPerThread Thread="0" ActualRows="10" Batches="0" ActualElapsedms="0" ActualCPUms="0" ActualEndOfScans="1" ActualExecutions="1" ActualExecutionMode="Row"></RunTimeCountersPerThread></RunTimeInformation><NestedLoops Optimized="0"><OuterReferences><ColumnReference Column="Expr1010"></ColumnReference><ColumnReference Column="Expr1011"></ColumnReference><ColumnReference Column="Expr1012"></ColumnReference></OuterReferences><RelOp NodeId="1" PhysicalOp="Merge Interval" LogicalOp="Merge Interval" EstimateRows="2" EstimateIO="0" EstimateCPU="0" AvgRowSize="23" EstimatedTotalSubtreeCost="0" Parallel="0" EstimateRebinds="0" EstimateRewinds="0" EstimatedExecutionMode="Row"><OutputList><ColumnReference Column="Expr1010"></ColumnReference><ColumnReference Column="Expr1011"></ColumnReference><ColumnReference Column="Expr1012"></ColumnReference></OutputList><RunTimeInformation><RunTimeCountersPerThread Thread="0" ActualRows="1" Batches="0" ActualElapsedms="0" ActualCPUms="0" ActualEndOfScans="1" ActualExecutions="1" ActualExecutionMode="Row"></RunTimeCountersPerThread></RunTimeInformation><MergeInterval><RelOp NodeId="2" PhysicalOp="Concatenation" LogicalOp="Concatenation" EstimateRows="2" EstimateIO="0" EstimateCPU="0" AvgRowSize="23" EstimatedTotalSubtreeCost="0" Parallel="0" EstimateRebinds="0" EstimateRewinds="0" EstimatedExecutionMode="Row"><OutputList><ColumnReference Column="Expr1010"></ColumnReference><ColumnReference Column="Expr1011"></ColumnReference><ColumnReference Column="Expr1012"></ColumnReference></OutputList><RunTimeInformation><RunTimeCountersPerThread Thread="0" ActualRows="2" Batches="0" ActualElapsedms="0" ActualCPUms="0" ActualEndOfScans="1" ActualExecutions="1" ActualExecutionMode="Row"></RunTimeCountersPerThread></RunTimeInformation><Concat><DefinedValues><DefinedValue><ColumnReference Column="Expr1010"></ColumnReference><ColumnReference Column="Expr1005"></ColumnReference><ColumnReference Column="Expr1008"></ColumnReference></DefinedValue><DefinedValue><ColumnReference Column="Expr1011"></ColumnReference><ColumnReference Column="Expr1006"></ColumnReference><ColumnReference Column="Expr1009"></ColumnReference></DefinedValue><DefinedValue><ColumnReference Column="Expr1012"></ColumnReference><ColumnReference Column="Expr1004"></ColumnReference><ColumnReference Column="Expr1007"></ColumnReference></DefinedValue></DefinedValues><RelOp NodeId="3" PhysicalOp="Compute Scalar" LogicalOp="Compute Scalar" EstimateRows="1" EstimateIO="0" EstimateCPU="0" AvgRowSize="23" EstimatedTotalSubtreeCost="0" Parallel="0" EstimateRebinds="0" EstimateRewinds="0" EstimatedExecutionMode="Row"><OutputList><ColumnReference Column="Expr1005"></ColumnReference><ColumnReference Column="Expr1006"></ColumnReference><ColumnReference Column="Expr1004"></ColumnReference></OutputList><RunTimeInformation><RunTimeCountersPerThread Thread="0" ActualRows="1" Batches="0" ActualElapsedms="0" ActualCPUms="0" ActualEndOfScans="1" ActualExecutions="1" ActualExecutionMode="Row"></RunTimeCountersPerThread></RunTimeInformation><ComputeScalar><DefinedValues><DefinedValue><ValueVector><ColumnReference Column="Expr1005"></ColumnReference><ColumnReference Column="Expr1006"></ColumnReference><ColumnReference Column="Expr1004"></ColumnReference></ValueVector><ScalarOperator ScalarString="GetRangeWithMismatchedTypes(CONVERT_IMPLICIT(datetime2(7),[@1],0),NULL,(22))"><Intrinsic FunctionName="GetRangeWithMismatchedTypes"><ScalarOperator><Identifier><ColumnReference Column="ConstExpr1002"><ScalarOperator><Convert DataType="datetime2" Scale="7" Style="0" Implicit="1"><ScalarOperator><Identifier><ColumnReference Column="@1"></ColumnReference></Identifier></ScalarOperator></Convert></ScalarOperator></ColumnReference></Identifier></ScalarOperator><ScalarOperator><Const ConstValue="NULL"></Const></ScalarOperator><ScalarOperator><Const ConstValue="(22)"></Const></ScalarOperator></Intrinsic></ScalarOperator></DefinedValue></DefinedValues><RelOp NodeId="4" PhysicalOp="Constant Scan" LogicalOp="Constant Scan" EstimateRows="1" EstimateIO="0" EstimateCPU="0" AvgRowSize="0" EstimatedTotalSubtreeCost="0" Parallel="0" EstimateRebinds="0" EstimateRewinds="0" EstimatedExecutionMode="Row"><OutputList></OutputList><RunTimeInformation><RunTimeCountersPerThread Thread="0" ActualRows="1" Batches="0" ActualElapsedms="0" ActualCPUms="0" ActualEndOfScans="1" ActualExecutions="1" ActualExecutionMode="Row"></RunTimeCountersPerThread></RunTimeInformation><ConstantScan></ConstantScan></RelOp></ComputeScalar></RelOp><RelOp NodeId="5" PhysicalOp="Compute Scalar" LogicalOp="Compute Scalar" EstimateRows="1" EstimateIO="0" EstimateCPU="0" AvgRowSize="23" EstimatedTotalSubtreeCost="0" Parallel="0" EstimateRebinds="0" EstimateRewinds="0" EstimatedExecutionMode="Row"><OutputList><ColumnReference Column="Expr1008"></ColumnReference><ColumnReference Column="Expr1009"></ColumnReference><ColumnReference Column="Expr1007"></ColumnReference></OutputList><RunTimeInformation><RunTimeCountersPerThread Thread="0" ActualRows="1" Batches="0" ActualElapsedms="0" ActualCPUms="0" ActualEndOfScans="1" ActualExecutions="1" ActualExecutionMode="Row"></RunTimeCountersPerThread></RunTimeInformation><ComputeScalar><DefinedValues><DefinedValue><ValueVector><ColumnReference Column="Expr1008"></ColumnReference><ColumnReference Column="Expr1009"></ColumnReference><ColumnReference Column="Expr1007"></ColumnReference></ValueVector><ScalarOperator ScalarString="GetRangeWithMismatchedTypes(NULL,CONVERT_IMPLICIT(datetime2(7),[@2],0),(10))"><Intrinsic FunctionName="GetRangeWithMismatchedTypes"><ScalarOperator><Const ConstValue="NULL"></Const></ScalarOperator><ScalarOperator><Identifier><ColumnReference Column="ConstExpr1003"><ScalarOperator><Convert DataType="datetime2" Scale="7" Style="0" Implicit="1"><ScalarOperator><Identifier><ColumnReference Column="@2"></ColumnReference></Identifier></ScalarOperator></Convert></ScalarOperator></ColumnReference></Identifier></ScalarOperator><ScalarOperator><Const ConstValue="(10)"></Const></ScalarOperator></Intrinsic></ScalarOperator></DefinedValue></DefinedValues><RelOp NodeId="6" PhysicalOp="Constant Scan" LogicalOp="Constant Scan" EstimateRows="1" EstimateIO="0" EstimateCPU="0" AvgRowSize="0" EstimatedTotalSubtreeCost="0" Parallel="0" EstimateRebinds="0" EstimateRewinds="0" EstimatedExecutionMode="Row"><OutputList></OutputList><RunTimeInformation><RunTimeCountersPerThread Thread="0" ActualRows="1" Batches="0" ActualElapsedms="0" ActualCPUms="0" ActualEndOfScans="1" ActualExecutions="1" ActualExecutionMode="Row"></RunTimeCountersPerThread></RunTimeInformation><ConstantScan></ConstantScan></RelOp></ComputeScalar></RelOp></Concat></RelOp></MergeInterval></RelOp><RelOp NodeId="7" PhysicalOp="Index Seek" LogicalOp="Index Seek" EstimateRows="10" EstimatedRowsRead="10" EstimateIO="0.003125" EstimateCPU="0.000168" AvgRowSize="17" EstimatedTotalSubtreeCost="0.003293" TableCardinality="10" Parallel="0" EstimateRebinds="0" EstimateRewinds="0" EstimatedExecutionMode="Row"><OutputList><ColumnReference Database="[electrotech_unificado_0fabda88]" Schema="[dbo]" Table="[Pedidos]" Column="ID_Pedido"></ColumnReference><ColumnReference Database="[electrotech_unificado_0fabda88]" Schema="[dbo]" Table="[Pedidos]" Column="Fecha"></ColumnReference></OutputList><RunTimeInformation><RunTimeCountersPerThread Thread="0" ActualRows="10" Batches="0" ActualElapsedms="0" ActualCPUms="0" ActualScans="1" ActualLogicalReads="2" ActualPhysicalReads="0" ActualReadAheads="0" ActualLobLogicalReads="0" ActualLobPhysicalReads="0" ActualLobReadAheads="0" ActualRowsRead="10" ActualEndOfScans="1" ActualExecutions="1" ActualExecutionMode="Row"></RunTimeCountersPerThread></RunTimeInformation><IndexScan Ordered="1" ScanDirection="FORWARD" ForcedIndex="0" ForceSeek="0" ForceScan="0" NoExpandHint="0" Storage="RowStore"><DefinedValues><DefinedValue><ColumnReference Database="[electrotech_unificado_0fabda88]" Schema="[dbo]" Table="[Pedidos]" Column="ID_Pedido"></ColumnReference></DefinedValue><DefinedValue><ColumnReference Database="[electrotech_unificado_0fabda88]" Schema="[dbo]" Table="[Pedidos]" Column="Fecha"></ColumnReference></DefinedValue></DefinedValues><Object Database="[electrotech_unificado_0fabda88]" Schema="[dbo]" Table="[Pedidos]" Index="[IX_Pedidos_Fecha]" IndexKind="NonClustered" Storage="RowStore"></Object><SeekPredicates><SeekPredicateNew><SeekKeys><StartRange ScanType="GT"><RangeColumns><ColumnReference Database="[electrotech_unificado_0fabda88]" Schema="[dbo]" Table="[Pedidos]" Column="Fecha"></ColumnReference></RangeColumns><RangeExpressions><ScalarOperator ScalarString="[Expr1010]"><Identifier><ColumnReference Column="Expr1010"></ColumnReference></Identifier></ScalarOperator></RangeExpressions></StartRange><EndRange ScanType="LT"><RangeColumns><ColumnReference Database="[electrotech_unificado_0fabda88]" Schema="[dbo]" Table="[Pedidos]" Column="Fecha"></ColumnReference></RangeColumns><RangeExpressions><ScalarOperator ScalarString="[Expr1011]"><Identifier><ColumnReference Column="Expr1011"></ColumnReference></Identifier></ScalarOperator></RangeExpressions></EndRange></SeekKeys></SeekPredicateNew></SeekPredicates></IndexScan></RelOp></NestedLoops></RelOp><ParameterList><ColumnReference Column="@2" ParameterDataType="varchar(8000)" ParameterCompiledValue="&apos;20260401&apos;" ParameterRuntimeValue="&apos;20260401&apos;"></ColumnReference><ColumnReference Column="@1" ParameterDataType="varchar(8000)" ParameterCompiledValue="&apos;20260301&apos;" ParameterRuntimeValue="&apos;20260301&apos;"></ColumnReference></ParameterList></QueryPlan></StmtSimple></Statements></Batch></BatchSequence></ShowPlanXML>
+Changed database context to 'electrotech_unificado_0fabda88'.
+OK: conteos, 29 unidades, 262050.00 DOP e inventario inicial.
+OK: correo duplicado rechazado.
+OK: cliente inexistente rechazado.
+OK: fallo de detalle revirtió cabecera, detalle y stock.
+OK: cambiar el producto de una línea ajusta ambos stocks.
+VALIDACIÓN COMPLETA: todas las comprobaciones pasaron.
+Changed database context to 'electrotech_unificado_0fabda88'.
+dbo AuditoriaPrecios 12
+dbo Categorias 10
+dbo Clientes 10
+dbo DetallePedidos 20
+dbo Pedidos 10
+dbo Productos 12
+dbo Sucursales 10
+dbo AuditoriaPrecios 1 ID_Auditoria int No
+dbo AuditoriaPrecios 2 ID_Producto int No
+dbo AuditoriaPrecios 3 PrecioAnterior decimal No
+dbo AuditoriaPrecios 4 PrecioNuevo decimal No
+dbo AuditoriaPrecios 5 FechaCambio datetime2 No
+dbo AuditoriaPrecios 6 Usuario nvarchar No
+dbo Categorias 1 ID_Categoria int No
+dbo Categorias 2 Nombre nvarchar No
+dbo Clientes 1 ID_Cliente int No
+dbo Clientes 2 Nombre nvarchar No
+dbo Clientes 3 Email nvarchar No
+dbo Clientes 4 Telefono nvarchar Sí
+dbo Clientes 5 FechaRegistro date No
+dbo DetallePedidos 1 ID_Pedido int No
+dbo DetallePedidos 2 ID_Producto int No
+dbo DetallePedidos 3 Cantidad int No
+dbo DetallePedidos 4 PrecioUnitario decimal No
+dbo Pedidos 1 ID_Pedido int No
+dbo Pedidos 2 Fecha datetime2 No
+dbo Pedidos 3 ID_Cliente int No
+dbo Pedidos 4 ID_Sucursal int No
+dbo Productos 1 ID_Producto int No
+dbo Productos 2 SKU varchar No
+dbo Productos 3 Nombre nvarchar No
+dbo Productos 4 Precio decimal No
+dbo Productos 5 Stock int No
+dbo Productos 6 ID_Categoria int No
+dbo Sucursales 1 ID_Sucursal int No
+dbo Sucursales 2 Codigo varchar No
+dbo Sucursales 3 Ciudad nvarchar No
+dbo Sucursales 4 Direccion nvarchar No
+1 Computadoras
+2 Celulares
+3 Periféricos
+4 Audio
+5 Monitores
+6 Almacenamiento
+7 Redes
+8 Impresión
+9 Energía
+10 Accesorios
+1 Ana Pérez ana@example.com 809-555-0101 2026-01-10
+2 Luis Gómez luis@example.com 809-555-0102 2026-01-11
+3 María Reyes maria@example.com NULL 2026-01-12
+4 José Peña jose@example.com 809-555-0104 2026-01-13
+5 Carmen Taveras carmen@example.com 809-555-0105 2026-01-14
+6 Pedro Almonte pedro@example.com 809-555-0106 2026-01-15
+7 Sofía Díaz sofia@example.com 809-555-0107 2026-01-16
+8 Carlos Núñez carlos@example.com 809-555-0108 2026-01-17
+9 Laura Martínez laura@example.com 809-555-0109 2026-01-18
+10 Diego Santos diego@example.com NULL 2026-01-19
+1 SUC-01 Santo Domingo Local ficticio 01, avenida Central
+2 SUC-02 Santiago Local ficticio 02, avenida Central
+3 SUC-03 La Romana Local ficticio 03, avenida Central
+4 SUC-04 Puerto Plata Local ficticio 04, avenida Central
+5 SUC-05 San Pedro de Macorís Local ficticio 05, avenida Central
+6 SUC-06 San Cristóbal Local ficticio 06, avenida Central
+7 SUC-07 Higüey Local ficticio 07, avenida Central
+8 SUC-08 San Francisco de Macorís Local ficticio 08, avenida Central
+9 SUC-09 Bonao Local ficticio 09, avenida Central
+10 SUC-10 Baní Local ficticio 10, avenida Central
+1 ET-001 Laptop Dell Inspiron 45000.00 98 1
+2 ET-002 Samsung Galaxy A55 24500.00 97 2
+3 ET-003 Mouse inalámbrico 650.00 95 3
+4 ET-004 Audífonos Bluetooth 1800.00 97 4
+5 ET-005 Monitor de 24 pulgadas 9000.00 97 5
+6 ET-006 SSD de 1 TB 4200.00 97 6
+7 ET-007 Router inalámbrico 2900.00 97 7
+8 ET-008 Impresora multifunción 12500.00 98 8
+9 ET-009 UPS de 1000 VA 6500.00 98 9
+10 ET-010 Mochila para laptop 1200.00 97 10
+11 ET-011 Teclado mecánico 3200.00 100 3
+12 ET-012 Bocina portátil 2900.00 100 4
+1 2026-03-02 10:00:00 1 1
+2 2026-03-03 10:00:00 2 2
+3 2026-03-05 10:00:00 1 3
+4 2026-03-08 10:00:00 3 4
+5 2026-03-10 10:00:00 4 5
+6 2026-03-14 10:00:00 5 6
+7 2026-03-18 10:00:00 6 7
+8 2026-03-22 10:00:00 7 8
+9 2026-03-27 10:00:00 8 9
+10 2026-03-30 10:00:00 9 10
+1 1 1 45000.00
+1 3 2 650.00
+2 2 1 24500.00
+2 4 1 1800.00
+3 5 2 9000.00
+3 6 1 4200.00
+4 7 1 2900.00
+4 8 1 12500.00
+5 9 1 6500.00
+5 10 2 1200.00
+6 1 1 45000.00
+6 4 2 1800.00
+7 2 2 24500.00
+7 3 3 650.00
+8 5 1 9000.00
+8 6 2 4200.00
+9 7 2 2900.00
+9 8 1 12500.00
+10 9 1 6500.00
+10 10 1 1200.00
+1 1 44900.00 45000.00 2026-02-01 00:00:00 Carga inicial simulada
+2 2 24400.00 24500.00 2026-02-01 00:00:00 Carga inicial simulada
+3 3 550.00 650.00 2026-02-01 00:00:00 Carga inicial simulada
+4 4 1700.00 1800.00 2026-02-01 00:00:00 Carga inicial simulada
+5 5 8900.00 9000.00 2026-02-01 00:00:00 Carga inicial simulada
+6 6 4100.00 4200.00 2026-02-01 00:00:00 Carga inicial simulada
+7 7 2800.00 2900.00 2026-02-01 00:00:00 Carga inicial simulada
+8 8 12400.00 12500.00 2026-02-01 00:00:00 Carga inicial simulada
+9 9 6400.00 6500.00 2026-02-01 00:00:00 Carga inicial simulada
+10 10 1100.00 1200.00 2026-02-01 00:00:00 Carga inicial simulada
+11 11 3100.00 3200.00 2026-02-01 00:00:00 Carga inicial simulada
+12 12 2800.00 2900.00 2026-02-01 00:00:00 Carga inicial simulada
+Changed database context to 'master'.

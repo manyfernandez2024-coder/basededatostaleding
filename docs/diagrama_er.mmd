@@ -1,0 +1,52 @@
+erDiagram
+    Categorias ||--o{ Productos : clasifica
+    Clientes ||--o{ Pedidos : realiza
+    Sucursales ||--o{ Pedidos : registra
+    Pedidos ||--o{ DetallePedidos : contiene
+    Productos ||--o{ DetallePedidos : aparece
+    Productos ||--o{ AuditoriaPrecios : registra_cambio
+    Categorias {
+        int ID_Categoria PK
+        nvarchar Nombre UK
+    }
+    Clientes {
+        int ID_Cliente PK
+        nvarchar Nombre
+        nvarchar Email UK
+        nvarchar Telefono "NULL permitido"
+        date FechaRegistro
+    }
+    Sucursales {
+        int ID_Sucursal PK
+        varchar Codigo UK
+        nvarchar Ciudad
+        nvarchar Direccion
+    }
+    Productos {
+        int ID_Producto PK
+        varchar SKU UK
+        nvarchar Nombre
+        decimal Precio
+        int Stock
+        int ID_Categoria FK
+    }
+    Pedidos {
+        int ID_Pedido PK
+        datetime2 Fecha
+        int ID_Cliente FK
+        int ID_Sucursal FK
+    }
+    DetallePedidos {
+        int ID_Pedido PK,FK
+        int ID_Producto PK,FK
+        int Cantidad
+        decimal PrecioUnitario
+    }
+    AuditoriaPrecios {
+        int ID_Auditoria PK
+        int ID_Producto FK
+        decimal PrecioAnterior
+        decimal PrecioNuevo
+        datetime2 FechaCambio
+        nvarchar Usuario
+    }

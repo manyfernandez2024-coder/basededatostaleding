@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="1280" viewBox="0 0 1640 1280">
+<rect width="1640" height="1280" fill="#f3f6fa"/>
+<text x="50" y="74.86" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#13263d">ElectroTech</text>
+<text x="50" y="118.09" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#52657a">Modelo entidad-relación · SQL Server 2022 · Manuel Fernández</text>
+<rect x="1240" y="44" width="350" height="45" rx="12" fill="#e0f1f2" stroke="#e0f1f2" stroke-width="2"/>
+<text x="1260" y="73.43" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#087e8b">7 tablas · inventario global</text>
+<rect x="50" y="180" width="390" height="144" rx="12" fill="#ffffff" stroke="#d5dee8" stroke-width="2"/>
+<rect x="50" y="180" width="390" height="54" rx="10" fill="#13263d" stroke="#13263d" stroke-width="2"/>
+<text x="70" y="213.92" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Categorias</text>
+<text x="64" y="264.45" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#087e8b">PK</text>
+<text x="127" y="266.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">ID_Categoria  INT</text>
+<text x="64" y="296.45" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#087e8b">UQ</text>
+<text x="127" y="298.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">Nombre  NVARCHAR(60)</text>
+<rect x="620" y="180" width="420" height="272" rx="12" fill="#ffffff" stroke="#d5dee8" stroke-width="2"/>
+<rect x="620" y="180" width="420" height="54" rx="10" fill="#13263d" stroke="#13263d" stroke-width="2"/>
+<text x="640" y="213.92" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Productos</text>
+<text x="634" y="264.45" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#087e8b">PK</text>
+<text x="697" y="266.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">ID_Producto  INT</text>
+<text x="634" y="296.45" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#087e8b">UQ</text>
+<text x="697" y="298.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">SKU  VARCHAR(20)</text>
+<text x="697" y="330.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">Nombre  NVARCHAR(100)</text>
+<text x="697" y="362.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">Precio  DECIMAL(12,2)</text>
+<text x="697" y="394.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">Stock  INT</text>
+<text x="634" y="424.45" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#087e8b">FK</text>
+<text x="697" y="426.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">ID_Categoria  INT</text>
+<rect x="1190" y="180" width="400" height="272" rx="12" fill="#ffffff" stroke="#d5dee8" stroke-width="2"/>
+<rect x="1190" y="180" width="400" height="54" rx="10" fill="#13263d" stroke="#13263d" stroke-width="2"/>
+<text x="1210" y="213.92" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">AuditoriaPrecios</text>
+<text x="1204" y="264.45" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#087e8b">PK</text>
+<text x="1267" y="266.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">ID_Auditoria  INT</text>
+<text x="1204" y="296.45" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#087e8b">FK</text>
+<text x="1267" y="298.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">ID_Producto  INT</text>
+<text x="1267" y="330.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">PrecioAnterior  DECIMAL(12,2)</text>
+<text x="1267" y="362.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">PrecioNuevo  DECIMAL(12,2)</text>
+<text x="1267" y="394.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">FechaCambio  DATETIME2(0)</text>
+<text x="1267" y="426.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">Usuario  NVARCHAR(128)</text>
+<rect x="50" y="620" width="390" height="240" rx="12" fill="#ffffff" stroke="#d5dee8" stroke-width="2"/>
+<rect x="50" y="620" width="390" height="54" rx="10" fill="#13263d" stroke="#13263d" stroke-width="2"/>
+<text x="70" y="653.92" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Clientes</text>
+<text x="64" y="704.45" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#087e8b">PK</text>
+<text x="127" y="706.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">ID_Cliente  INT</text>
+<text x="127" y="738.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">Nombre  NVARCHAR(100)</text>
+<text x="64" y="768.45" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#087e8b">UQ</text>
+<text x="127" y="770.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">Email  NVARCHAR(150)</text>
+<text x="127" y="802.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">Telefono  NVARCHAR(25) *</text>
+<text x="127" y="834.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">FechaRegistro  DATE</text>
+<rect x="620" y="620" width="420" height="208" rx="12" fill="#ffffff" stroke="#d5dee8" stroke-width="2"/>
+<rect x="620" y="620" width="420" height="54" rx="10" fill="#13263d" stroke="#13263d" stroke-width="2"/>
+<text x="640" y="653.92" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Pedidos</text>
+<text x="634" y="704.45" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#087e8b">PK</text>
+<text x="697" y="706.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">ID_Pedido  INT</text>
+<text x="697" y="738.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">Fecha  DATETIME2(0)</text>
+<text x="634" y="768.45" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#087e8b">FK</text>
+<text x="697" y="770.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">ID_Cliente  INT</text>
+<text x="634" y="800.45" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#087e8b">FK</text>
+<text x="697" y="802.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">ID_Sucursal  INT</text>
+<rect x="1190" y="620" width="400" height="208" rx="12" fill="#ffffff" stroke="#d5dee8" stroke-width="2"/>
+<rect x="1190" y="620" width="400" height="54" rx="10" fill="#13263d" stroke="#13263d" stroke-width="2"/>
+<text x="1210" y="653.92" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">DetallePedidos</text>
+<text x="1204" y="704.45" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#087e8b">PK/FK</text>
+<text x="1267" y="706.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">ID_Pedido  INT</text>
+<text x="1204" y="736.45" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#087e8b">PK/FK</text>
+<text x="1267" y="738.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">ID_Producto  INT</text>
+<text x="1267" y="770.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">Cantidad  INT</text>
+<text x="1267" y="802.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">PrecioUnitario  DECIMAL(12,2)</text>
+<rect x="620" y="930" width="420" height="208" rx="12" fill="#ffffff" stroke="#d5dee8" stroke-width="2"/>
+<rect x="620" y="930" width="420" height="54" rx="10" fill="#13263d" stroke="#13263d" stroke-width="2"/>
+<text x="640" y="963.92" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Sucursales</text>
+<text x="634" y="1014.45" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#087e8b">PK</text>
+<text x="697" y="1016.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">ID_Sucursal  INT</text>
+<text x="634" y="1046.45" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#087e8b">UQ</text>
+<text x="697" y="1048.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">Codigo  VARCHAR(10)</text>
+<text x="697" y="1080.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">Ciudad  NVARCHAR(60)</text>
+<text x="697" y="1112.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">Direccion  NVARCHAR(150)</text>
+<polyline points="440,263 620,263" fill="none" stroke="#087e8b" stroke-width="3"/>
+<text x="455" y="248.6" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#087e8b">1</text>
+<text x="557" y="248.6" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#087e8b">0..N</text>
+<text x="477" y="291.28" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52657a">clasifica</text>
+<polyline points="1040,263 1190,263" fill="none" stroke="#087e8b" stroke-width="3"/>
+<text x="1052" y="248.6" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#087e8b">1</text>
+<text x="1131" y="248.6" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#087e8b">0..N</text>
+<text x="1060" y="291.28" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52657a">audita</text>
+<polyline points="440,712 620,712" fill="none" stroke="#087e8b" stroke-width="3"/>
+<text x="455" y="697.6" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#087e8b">1</text>
+<text x="557" y="697.6" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#087e8b">0..N</text>
+<text x="478" y="740.28" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52657a">realiza</text>
+<polyline points="1040,712 1190,712" fill="none" stroke="#087e8b" stroke-width="3"/>
+<text x="1052" y="697.6" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#087e8b">1</text>
+<text x="1131" y="697.6" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#087e8b">0..N</text>
+<text x="1060" y="740.28" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#52657a">contiene</text>
+<polyline points="1040,413 1110,413 1110,558 1390,558 1390,620" fill="none" stroke="#087e8b" stroke-width="3"/>
+<text x="1052" y="398.6" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#087e8b">1</text>
+<text x="1404" y="598.6" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#087e8b">0..N</text>
+<text x="1150" y="543.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#52657a">aparece en</text>
+<polyline points="830,828 830,930" fill="none" stroke="#087e8b" stroke-width="3"/>
+<text x="845" y="860.6" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#087e8b">0..N</text>
+<text x="845" y="917.6" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#087e8b">1</text>
+<text x="710" y="884.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#52657a">registra</text>
+<rect x="50" y="959" width="490" height="166" rx="12" fill="#e0f1f2" stroke="#e0f1f2" stroke-width="2"/>
+<text x="72" y="997.09" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#087e8b">Relación N:M resuelta</text>
+<text x="72" y="1036.26" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#13263d">Pedidos ↔ Productos</text>
+<text x="72" y="1070.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">DetallePedidos usa una PK compuesta:</text>
+<text x="72" y="1100.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#13263d">(ID_Pedido, ID_Producto).</text>
+<text x="1190" y="961.77" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#52657a">PK  Clave primaria</text>
+<text x="1190" y="999.77" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#52657a">FK  Clave foránea</text>
+<text x="1190" y="1037.77" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#52657a">UQ  Valor único</text>
+<text x="1190" y="1074.94" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#52657a">*  Único campo que admite NULL</text>
+<text x="50" y="1210.26" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#52657a">1 = un padre obligatorio · 0..N = cero o varios hijos · Sin borrados en cascada</text>
+<text x="50" y="1246.77" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#52657a">Una cabecera puede existir sin líneas; la venta completa se registra dentro de una transacción.</text>
+</svg>

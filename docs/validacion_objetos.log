@@ -1,0 +1,34 @@
+Changed database context to 'electrotech'.
+OK: procedimiento rechazó sucursal inexistente.
+1 2026-03-02 10:00:00 1 SUC-01 Santo Domingo Ana Pérez 1 Laptop Dell Inspiron 1 45000.00 45000.00
+1 2026-03-02 10:00:00 1 SUC-01 Santo Domingo Ana Pérez 3 Mouse inalámbrico 2 650.00 1300.00
+2 2026-03-03 10:00:00 2 SUC-02 Santiago Luis Gómez 2 Samsung Galaxy A55 1 24500.00 24500.00
+2 2026-03-03 10:00:00 2 SUC-02 Santiago Luis Gómez 4 Audífonos Bluetooth 1 1800.00 1800.00
+3 2026-03-05 10:00:00 3 SUC-03 La Romana Ana Pérez 5 Monitor de 24 pulgadas 2 9000.00 18000.00
+3 2026-03-05 10:00:00 3 SUC-03 La Romana Ana Pérez 6 SSD de 1 TB 1 4200.00 4200.00
+4 2026-03-08 10:00:00 4 SUC-04 Puerto Plata María Reyes 7 Router inalámbrico 1 2900.00 2900.00
+4 2026-03-08 10:00:00 4 SUC-04 Puerto Plata María Reyes 8 Impresora multifunción 1 12500.00 12500.00
+5 2026-03-10 10:00:00 5 SUC-05 San Pedro de Macorís José Peña 9 UPS de 1000 VA 1 6500.00 6500.00
+5 2026-03-10 10:00:00 5 SUC-05 San Pedro de Macorís José Peña 10 Mochila para laptop 2 1200.00 2400.00
+6 2026-03-14 10:00:00 6 SUC-06 San Cristóbal Carmen Taveras 1 Laptop Dell Inspiron 1 45000.00 45000.00
+6 2026-03-14 10:00:00 6 SUC-06 San Cristóbal Carmen Taveras 4 Audífonos Bluetooth 2 1800.00 3600.00
+7 2026-03-18 10:00:00 7 SUC-07 Higüey Pedro Almonte 2 Samsung Galaxy A55 2 24500.00 49000.00
+7 2026-03-18 10:00:00 7 SUC-07 Higüey Pedro Almonte 3 Mouse inalámbrico 3 650.00 1950.00
+8 2026-03-22 10:00:00 8 SUC-08 San Francisco de Macorís Sofía Díaz 5 Monitor de 24 pulgadas 1 9000.00 9000.00
+8 2026-03-22 10:00:00 8 SUC-08 San Francisco de Macorís Sofía Díaz 6 SSD de 1 TB 2 4200.00 8400.00
+9 2026-03-27 10:00:00 9 SUC-09 Bonao Carlos Núñez 7 Router inalámbrico 2 2900.00 5800.00
+9 2026-03-27 10:00:00 9 SUC-09 Bonao Carlos Núñez 8 Impresora multifunción 1 12500.00 12500.00
+10 2026-03-30 10:00:00 10 SUC-10 Baní Laura Martínez 9 UPS de 1000 VA 1 6500.00 6500.00
+10 2026-03-30 10:00:00 10 SUC-10 Baní Laura Martínez 10 Mochila para laptop 1 1200.00 1200.00
+1 2026-03-02 10:00:00 Ana Pérez Laptop Dell Inspiron 1 45000.00 45000.00
+1 2026-03-02 10:00:00 Ana Pérez Mouse inalámbrico 2 650.00 1300.00
+OK: INSERT, UPDATE y DELETE de varias filas mantuvieron el stock.
+OK: stock insuficiente rechazó la venta completa.
+Después de INSERT: -5 y -4 11 95
+Después de INSERT: -5 y -4 12 96
+OK: auditoría multifila; no registra actualizaciones sin cambio.
+3 650.00 660.00 sa
+2 24500.00 24510.00 sa
+1 45000.00 45010.00 sa
+
+OK: datos completos de las siete tablas conservados.
